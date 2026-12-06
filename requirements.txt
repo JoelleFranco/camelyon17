@@ -12,7 +12,7 @@ debugpy==1.8.22
 docutils==0.19
 dpcpp-cpp-rt==2026.1.2
 executing==2.3.0
-filelock==4.2.4
+filelock==4.3.0
 fonttools==4.68.0
 fsspec==2026.9.0
 intel-cmplr-lib-rt==2026.1.2
