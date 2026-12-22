@@ -9,7 +9,7 @@ comm==0.2.3
 contourpy==1.4.0
 cycler==0.12.1
 debugpy==1.8.22
-docutils==0.19
+docutils==0.23.1
 dpcpp-cpp-rt==2026.1.2
 executing==2.3.0
 filelock==4.2.4
